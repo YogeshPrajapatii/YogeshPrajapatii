@@ -6,7 +6,7 @@
 <text x="34.0" y="142.0" fill="#9DA7B3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Contributions · last 12 months</text>
 <line x1="380" y1="66" x2="380" y2="174" stroke="#30363D"/>
 <line x1="730" y1="66" x2="730" y2="174" stroke="#30363D"/>
-<text x="555.0" y="116.0" fill="#39D353" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">1</text>
+<text x="555.0" y="116.0" fill="#39D353" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">0</text>
 <text x="555.0" y="146.0" fill="#9DA7B3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle">days</text>
 <text x="555.0" y="174.0" fill="#E6EDF3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Current streak</text>
 <text x="900.0" y="116.0" fill="#39D353" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">311</text>
